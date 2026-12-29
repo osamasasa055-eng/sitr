@@ -56,11 +56,11 @@ main{scroll-margin-top:76px}
 .nav a{display:block;padding:11px 10px;border-radius:10px;color:var(--ink-2);font-size:.98rem}
 .nav a:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand-dk)}
 .nav a[aria-current="page"]{color:var(--brand-dk);font-weight:700;background:var(--brand-soft)}
-@media (min-width:900px){
+@media (min-width:960px){
   .nav-toggle{display:none}
   .nav,.nav.open{display:block;position:static;background:none;border:0;padding:0;box-shadow:none}
   .nav ul{flex-direction:row;gap:2px}
-  .nav a{padding:8px 11px;font-size:.92rem}
+  .nav a{padding:8px 9px;font-size:.86rem;white-space:nowrap}
 }
 
 /* ---------- hero ---------- */
@@ -186,7 +186,8 @@ table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
 th,td{text-align:start;padding:11px 13px;border-bottom:1px solid var(--line-2);vertical-align:top}
 th{background:#f4f1ea;font-family:'KufiAr';font-size:.82rem;font-weight:700;color:var(--ink-2);white-space:nowrap}
 tr:last-child td{border-bottom:0}
-td.mono,th.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;text-align:left;font-size:.8rem;word-break:break-all}
+td.mono,th.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;text-align:left;font-size:.8rem;white-space:nowrap;word-break:normal}
+@media (max-width:640px){th,td{padding:9px 10px}.fp-table{min-width:0}.fp-table th:nth-child(4),.fp-table td:nth-child(4){display:none}.fp-table td.mono,.fp-table th.mono{font-size:.66rem;white-space:normal;word-break:break-all}}
 
 /* forms */
 .form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin-bottom:16px}
